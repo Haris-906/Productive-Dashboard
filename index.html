@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Productivity Dashboard</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="morning">
+    <header>
+      <div class="brand">
+        <span class="icon solid">▲</span>
+        <div>
+          <h1>Productivity Dashboard</h1>
+          <small id="greeting">Good morning</small>
+        </div>
+      </div>
+      <button class="btn ghost" id="theme-toggle" aria-label="Toggle theme">
+        ☾
+      </button>
+    </header>
+    <main>
+      <section id="dashboard">
+        <div class="hero">
+          <div>
+            <div id="time">06:32 PM</div>
+            <div id="date">Thursday, December 24, 2026</div>
+          </div>
+          <div class="panel weather">
+            <small id="weather-location">📍 Lahore</small>
+
+            <div id="weather-data">
+              <div class="temp">
+                <span id="weather-temp">--°C</span>
+                <small id="weather-condition">Condition</small>
+              </div>
+              <dl>
+                <div>
+                  <dt>Humidity</dt>
+                  <dd id="humidity">--%</dd>
+                </div>
+                <div>
+                  <dt>Wind</dt>
+                  <dd id="wind">-- km/h</dd>
+                </div>
+                <div>
+                  <dt>Precipitation</dt>
+                  <dd id="precipitation">--%</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div id="location-hint" class="hidden">
+              <button class="location-btn btn">Turn on location</button>
+            </div>
+          </div>
+        </div>
+        <h3>Daily tools</h3>
+        <div class="grid">
+          <button class="card" data-target="todo">
+            <span class="icon">✓</span>Todo List<span class="chev">›</span>
+          </button>
+          <button class="card" data-target="planner">
+            <span class="icon">▦</span>Daily Planner<span class="chev">›</span>
+          </button>
+          <button class="card" data-target="goals">
+            <span class="icon">◎</span>Daily Goals<span class="chev">›</span>
+          </button>
+          <button class="card" data-target="pomodoro">
+            <span class="icon">◷</span>Pomodoro Timer<span class="chev">›</span>
+          </button>
+          <button class="card" data-target="quote">
+            <span class="icon">❝</span>Motivation Quote<span class="chev"
+              >›</span
+            >
+          </button>
+        </div>
+      </section>
+
+      <section class="view hidden" id="todo">
+        <div class="view-head">
+          <button class="btn ghost back">← Back to Dashboard</button>
+          <h2>Todo List</h2>
+        </div>
+        <div class="panel">
+          <label for="task">New task</label>
+          <div class="add">
+            <input id="task" placeholder="Add a new to-do..." /><button
+              class="btn"
+              id="add-task-btn"
+            >
+              Add Task
+            </button>
+          </div>
+          <ul id="task-list"></ul>
+        </div>
+      </section>
+
+      <section class="view hidden" id="planner">
+        <div class="view-head">
+          <button class="btn ghost back">← Back to Dashboard</button>
+          <h2>Daily Planner</h2>
+        </div>
+        <div class="panel">
+          <ul id="planner-list">
+            <li class="item">
+              <time>6:00 AM</time
+              ><input
+                class="plan-input"
+                placeholder="Add a plan..."
+                aria-label="Plan for hour 6"
+              /><button class="mini clear" aria-label="Clear">✕</button>
+            </li>
+            <li class="item">
+              <time>7:00 AM</time
+              ><input
+                class="plan-input"
+                placeholder="Add a plan..."
+                aria-label="Plan for hour 7"
+              /><button class="mini clear" aria-label="Clear">✕</button>
+            </li>
+            <li class="item">
+              <time>8:00 AM</time
+              ><input
+                class="plan-input"
+                placeholder="Add a plan..."
+                aria-label="Plan for hour 8"
+              /><button class="mini clear" aria-label="Clear">✕</button>
+            </li>
+            <li class="item">
+              <time>9:00 AM</time
+              ><input
+                class="plan-input"
+                placeholder="Add a plan..."
+                aria-label="Plan for hour 9"
+              /><button class="mini clear" aria-label="Clear">✕</button>
+            </li>
+            <li class="item">
+              <time>10:00 AM</time
+              ><input
+                class="plan-input"
+                placeholder="Add a plan..."
+                aria-label="Plan for hour 10"
+              /><button class="mini clear" aria-label="Clear">✕</button>
+            </li>
+            <li class="item">
+              <time>11:00 AM</time
+              ><input
+                class="plan-input"
+                placeholder="Add a plan..."
+                aria-label="Plan for hour 11"
+              /><button class="mini clear" aria-label="Clear">✕</button>
+            </li>
+            <li class="item">
+              <time>12:00 PM</time
+              ><input
+                class="plan-input"
+                placeholder="Add a plan..."
+                aria-label="Plan for hour 12"
+              /><button class="mini clear" aria-label="Clear">✕</button>
+            </li>
+            <li class="item">
+              <time>1:00 PM</time
+              ><input
+                class="plan-input"
+                placeholder="Add a plan..."
+                aria-label="Plan for hour 13"
+              /><button class="mini clear" aria-label="Clear">✕</button>
+            </li>
+            <li class="item">
+              <time>2:00 PM</time
+              ><input
+                class="plan-input"
+                placeholder="Add a plan..."
+                aria-label="Plan for hour 14"
+              /><button class="mini clear" aria-label="Clear">✕</button>
+            </li>
+            <li class="item">
+              <time>3:00 PM</time
+              ><input
+                class="plan-input"
+                placeholder="Add a plan..."
+                aria-label="Plan for hour 15"
+              /><button class="mini clear" aria-label="Clear">✕</button>
+            </li>
+            <li class="item">
+              <time>4:00 PM</time
+              ><input
+                class="plan-input"
+                placeholder="Add a plan..."
+                aria-label="Plan for hour 16"
+              /><button class="mini clear" aria-label="Clear">✕</button>
+            </li>
+            <li class="item">
+              <time>5:00 PM</time
+              ><input
+                class="plan-input"
+                placeholder="Add a plan..."
+                aria-label="Plan for hour 17"
+              /><button class="mini clear" aria-label="Clear">✕</button>
+            </li>
+            <li class="item">
+              <time>6:00 PM</time
+              ><input
+                class="plan-input"
+                placeholder="Add a plan..."
+                aria-label="Plan for hour 18"
+              /><button class="mini clear" aria-label="Clear">✕</button>
+            </li>
+            <li class="item">
+              <time>7:00 PM</time
+              ><input
+                class="plan-input"
+                placeholder="Add a plan..."
+                aria-label="Plan for hour 19"
+              /><button class="mini clear" aria-label="Clear">✕</button>
+            </li>
+            <li class="item">
+              <time>8:00 PM</time
+              ><input
+                class="plan-input"
+                placeholder="Add a plan..."
+                aria-label="Plan for hour 20"
+              /><button class="mini clear" aria-label="Clear">✕</button>
+            </li>
+            <li class="item">
+              <time>9:00 PM</time
+              ><input
+                class="plan-input"
+                placeholder="Add a plan..."
+                aria-label="Plan for hour 21"
+              /><button class="mini clear" aria-label="Clear">✕</button>
+            </li>
+            <li class="item">
+              <time>10:00 PM</time
+              ><input
+                class="plan-input"
+                placeholder="Add a plan..."
+                aria-label="Plan for hour 22"
+              /><button class="mini clear" aria-label="Clear">✕</button>
+            </li>
+            <li class="item">
+              <time>11:00 PM</time
+              ><input
+                class="plan-input"
+                placeholder="Add a plan..."
+                aria-label="Plan for hour 23"
+              /><button class="mini clear" aria-label="Clear">✕</button>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="view hidden" id="goals">
+        <div class="view-head">
+          <button class="btn ghost back">← Back to Dashboard</button>
+          <h2>Daily Goals</h2>
+        </div>
+        <div class="panel">
+          <label for="goal">New daily goal</label>
+          <div class="add">
+            <input id="goal" placeholder="Set a goal for today..." /><button
+              class="btn"
+              id="add-goal-btn"
+            >
+              Add Goal
+            </button>
+          </div>
+          <div class="progress">
+            <div>
+              <b>Today’s progress</b
+              ><span id="goal-count">1 of 2 completed</span>
+            </div>
+            <progress id="goal-bar" value="1" max="2"></progress>
+          </div>
+          <ul id="goal-list"></ul>
+        </div>
+      </section>
+
+      <section class="view hidden" id="pomodoro">
+        <div class="view-head">
+          <button class="btn ghost back">← Back to Dashboard</button>
+          <h2>Pomodoro Timer</h2>
+        </div>
+        <div class="panel center small">
+          <div class="ring">
+            <strong id="timer-display">25:00</strong
+            ><span id="session-label">Work Session</span>
+          </div>
+          <div class="actions">
+            <button class="btn" id="start-btn">Start</button
+            ><button class="btn ghost" id="pause-btn">Pause</button
+            ><button class="btn ghost" id="reset-btn">Reset</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="view hidden" id="quote">
+        <div class="view-head">
+          <button class="btn ghost back">← Back to Dashboard</button>
+          <h2>Motivation Quote</h2>
+        </div>
+        <div class="panel center">
+          <span class="icon">❝</span>
+          <blockquote id="quote-text">
+            “Small steps every day add up.”
+          </blockquote>
+          <p id="quote-author">Author name</p>
+          <button class="btn" id="new-quote-btn">New Quote</button>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
